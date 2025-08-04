@@ -1,0 +1,11 @@
+import copy
+dict1={'user':'runoob','num':[1,2,3]}
+dict2=dict1
+dict3=dict1.copy()
+dict4=copy.deepcopy(dict1)
+dict1['user']='root'
+dict1['num'].remove(1)
+print('dict1=',dict1)
+print('dict2=',dict2)
+print('dict3=',dict3)
+print('dict4=',dict4)
